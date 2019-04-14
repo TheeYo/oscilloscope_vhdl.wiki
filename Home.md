@@ -8,7 +8,7 @@ Roughly it is an oscilloscope:
 * store in a buffer containing samples for 1 line of display
 * output to screen via VGA (1440x900), using a standard PLL IP block to generate
 * set the X-axis timing (2[s/div] to 200[us/dev] )
-* manually or automatic set trigger level
+* trigger detection using a manually or automatic set trigger level, switchable up or down
 * show info about the signal (current frequency, min/max/acutal value) on 7-segmented display
 And also some simple block signal generation
 
