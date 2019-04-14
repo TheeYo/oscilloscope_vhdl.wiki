@@ -4,12 +4,15 @@ This hobby project is used as a project to learn FPGA programming and environmen
 
 ## Tooling overview
 The following tools are used:
-* Project creator
-* Sigasi studio for code editing
-* Modelsim for syntax checking and simulation
-* Quartus II for synthesis and deployment
+* Sigasi studio 4.2 for VHDL code editing
+* Model_sim_ FPGA starter edition 10.5b for syntax checking and simulation
+* Quartus II 18.1 for synthesis and deployment on the DE1 board
+* LTspice XVII for some analogue signal investigation (not used much)
 All are free versions
 
-## Tool usage
-* set the version to VHDL 2008
-* Quartus is slow in giving syntax feedback - for that Sigasi is used first (easy editing), and Modelsim (improved syntax checking and optionally testing)
+## VHDL vs Verilog
+VHDL and Verilog are the two most-used languages for FPGA programming. I started with Verilog after some investigation on internet, but changed that to VHDL because the syntax is much more clear/logical to me.
+
+## Tips for tool usage
+* Set the VHDL code version to VHDL 2008
+* Quartus is slow in giving syntax feedback - for that Sigasi is used first (easy editing), and Modelsim (improved syntax checking wrt. Sigasi and optionally testing)
