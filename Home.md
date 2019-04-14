@@ -2,6 +2,20 @@
 
 This hobby project is used as a project to learn FPGA programming and environment (language, programming tools, testing methodology) for the author. This development was done using the [Terasic DE1-SoC](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=165&No=836&PartNo=1) development board. This projects is shared so others may benefit from it.
 
+## Overview of functionality
+Roughly it is an oscilloscope:
+* read using the ADC, 450 [KS/s]
+* store in a buffer containing samples for 1 line of display
+* output to screen via VGA (1440x900), using a standard PLL IP block to generate
+* set the X-axis timing (2[s/div] to 200[us/dev] )
+* manually or automatic set trigger level
+* show info about the signal (current frequency, min/max/acutal value) on 7-segmented display
+And also some simple block signal generation
+
+Possible extensions/improvements:
+* add a second input signal and support X vs Y display
+* use a big screen buffer to make the VGA module more generic
+
 ## Tooling overview
 The following tools are used:
 * Sigasi studio 4.2 for VHDL code editing
