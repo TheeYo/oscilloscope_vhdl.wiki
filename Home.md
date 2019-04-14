@@ -4,13 +4,14 @@ This hobby project is used as a project to learn FPGA programming and environmen
 
 ## Overview of functionality
 Roughly it is an oscilloscope:
-* read using the ADC, 450 [KS/s]
+* read using the ADC @450 [kS/s], input is 0-4,095 [V]
 * store in a buffer containing samples for 1 line of display
-* output to screen via VGA (1440x900), using a standard PLL IP block to generate
+* output to screen via VGA (1440x900), using a standard PLL IP block to generate correctly timed signals
 * set the X-axis timing (2[s/div] to 200[us/dev] )
 * trigger detection using a manually or automatic set trigger level, switchable up or down
 * show info about the signal (current frequency, min/max/acutal value) on 7-segmented display
-And also some simple block signal generation
+And also some simple signal generation:
+* 50% duty cycle block generation on different frequencies: 1, 10 and 100 [Hz] and 1,10,100 kHz
 
 Possible extensions/improvements:
 * add a second input signal and support X vs Y display
