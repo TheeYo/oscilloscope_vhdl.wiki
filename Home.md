@@ -4,6 +4,7 @@ This hobby project is used as a project to learn FPGA programming and environmen
 
 ## Tooling overview
 The following tools are used:
+* Project creator
 * Sigasi studio for code editing
 * Modelsim for syntax checking and simulation
 * Quartus II for synthesis and deployment
