@@ -11,7 +11,7 @@ Roughly it is an oscilloscope:
 * trigger detection using a manually or automatic set trigger level, switchable up or down
 * show info about the signal (current frequency, min/max/acutal value) on 7-segmented display
 And also some simple signal generation:
-* 50% duty cycle block generation on different frequencies: 1, 10 and 100 [Hz] and 1,10,100 kHz
+* 50% duty cycle block generation on different frequencies: 1, 10 and 100 [Hz] and 1, 10 and 100 [kHz]
 
 Possible extensions/improvements:
 * add a second input signal and support X vs Y display
